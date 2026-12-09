@@ -58,7 +58,7 @@ const sampleTable = initTable(
 );
 
 // Инициализация модулей
-const applySearching = initSearching(sampleTable.search.elements.search);
+const applySearching = initSearching(sampleTable.search.elements.search.name);
 
 const applyFiltering = initFiltering(sampleTable.filter.elements, {
   searchBySeller: indexes.sellers,
